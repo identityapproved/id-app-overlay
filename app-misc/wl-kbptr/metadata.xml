@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<!-- maintainer-needed -->
+	<longdescription lang="en">
+		wl-kbptr moves and clicks the pointer from the keyboard on
+		wlroots-based Wayland compositors: pick a screen area by label,
+		narrow it down, then click.
+	</longdescription>
+	<use>
+		<flag name="opencv">Build the floating mode's detect source with <pkg>media-libs/opencv</pkg>, which finds clickable areas on screen</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">moverest/wl-kbptr</remote-id>
+		<bugs-to>https://github.com/moverest/wl-kbptr/issues</bugs-to>
+	</upstream>
+</pkgmetadata>
