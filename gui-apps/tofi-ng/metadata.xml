@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<!-- maintainer-needed -->
+	<longdescription lang="en">
+		tofi-ng is a maintained fork of philj56/tofi: a tiny, fast dynamic
+		menu for wlroots-based Wayland compositors, with upstream bug fixes
+		(multi-monitor output, musl build, layer-shell null checks) applied.
+		Installs the same tofi, tofi-run and tofi-drun commands.
+	</longdescription>
+	<use>
+		<flag name="man">Build the man pages with <pkg>app-text/scdoc</pkg></flag>
+	</use>
+	<upstream>
+		<remote-id type="github">identityapproved/tofi-ng</remote-id>
+		<bugs-to>https://github.com/identityapproved/tofi-ng/issues</bugs-to>
+	</upstream>
+</pkgmetadata>
